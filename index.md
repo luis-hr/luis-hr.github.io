@@ -2,8 +2,6 @@
 layout: single
 author_profile: true
 ---
-
-## About Me
 I am a first-year Computer Science Ph.D. student at the University of Michigan, working under
 [Prof. Jean-Baptiste Jeannin](https://websites.umich.edu/~jeannin/) in 
 the [MARVL](https://marvl.engin.umich.edu/) group.
